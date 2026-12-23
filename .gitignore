@@ -1,0 +1,26 @@
+# 本地虚拟环境与密钥
+.venv/
+venv/
+.env
+*.key
+*.pem
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# 系统 / 编辑器
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
+*.swp
+
+# 临时文件
+*.log
+*.tmp
+~$*
+
+*.miora

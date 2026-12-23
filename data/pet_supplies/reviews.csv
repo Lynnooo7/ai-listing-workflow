@@ -1,0 +1,420 @@
+﻿review_id,asin,segment,rating,polarity,pain_tag,text
+R00001,B01000034,Dog Bed,5,pos,,Quality feels solid and the size matched the description.
+R00002,B01000034,Dog Bed,5,pos,,"Exactly what the listing promised, fast shipping too."
+R00003,B01000034,Dog Bed,3,neg,hard_to_clean,Hard to clean because the cover cannot be removed for washing.
+R00004,B01000034,Dog Bed,1,neg,size_too_small,"Much smaller than the photos suggested, my pet barely fits."
+R00005,B01000034,Dog Bed,5,pos,,Easy to clean and my puppy loves it.
+R00006,B01000034,Dog Bed,1,neg,odor,"Strong chemical smell out of the box, took a week to air out."
+R00007,B01000034,Dog Bed,2,neg,size_too_small,"Much smaller than the photos suggested, my pet barely fits."
+R00008,B01000034,Dog Bed,5,pos,,Easy to clean and my puppy loves it.
+R00009,B01000034,Dog Bed,5,pos,,Held up well after a month of daily use.
+R00010,B01000070,Dog Bed,4,pos,,Held up well after a month of daily use.
+R00011,B01000070,Dog Bed,1,neg,odor,"Strong chemical smell out of the box, took a week to air out."
+R00012,B01000070,Dog Bed,2,neg,sheds_fur,The fabric holds every bit of fur and it is impossible to brush off.
+R00013,B01000070,Dog Bed,5,pos,,"Great value for the price, my cat uses it every day."
+R00014,B01000070,Dog Bed,3,neg,sheds_fur,The fabric holds every bit of fur and it is impossible to brush off.
+R00015,B01000081,Dog Bed,3,neg,sheds_fur,The fabric holds every bit of fur and it is impossible to brush off.
+R00016,B01000081,Dog Bed,5,pos,,Quality feels solid and the size matched the description.
+R00017,B01000081,Dog Bed,5,pos,,Held up well after a month of daily use.
+R00018,B01000081,Dog Bed,1,neg,sheds_fur,The fabric holds every bit of fur and it is impossible to brush off.
+R00019,B01000081,Dog Bed,5,pos,,Easy to clean and my puppy loves it.
+R00020,B01000081,Dog Bed,5,pos,,"Exactly what the listing promised, fast shipping too."
+R00021,B01000081,Dog Bed,1,neg,sheds_fur,The fabric holds every bit of fur and it is impossible to brush off.
+R00022,B01000081,Dog Bed,4,pos,,"Great value for the price, my cat uses it every day."
+R00023,B01000089,Dog Bed,5,pos,,Easy to clean and my puppy loves it.
+R00024,B01000089,Dog Bed,5,pos,,"Great value for the price, my cat uses it every day."
+R00025,B01000089,Dog Bed,2,neg,sheds_fur,The fabric holds every bit of fur and it is impossible to brush off.
+R00026,B01000089,Dog Bed,3,neg,odor,"Strong chemical smell out of the box, took a week to air out."
+R00027,B01000089,Dog Bed,5,pos,,"Great value for the price, my cat uses it every day."
+R00028,B01000142,Dog Bed,1,neg,packaging_damaged,Arrived with the box crushed and a tear in the fabric.
+R00029,B01000142,Dog Bed,1,neg,hard_to_clean,Hard to clean because the cover cannot be removed for washing.
+R00030,B01000142,Dog Bed,5,pos,,Quality feels solid and the size matched the description.
+R00031,B01000142,Dog Bed,3,neg,hard_to_clean,Hard to clean because the cover cannot be removed for washing.
+R00032,B01000142,Dog Bed,3,neg,packaging_damaged,Arrived with the box crushed and a tear in the fabric.
+R00033,B01000142,Dog Bed,4,pos,,"Exactly what the listing promised, fast shipping too."
+R00034,B01000224,Dog Bed,4,pos,,"Great value for the price, my cat uses it every day."
+R00035,B01000224,Dog Bed,4,pos,,Quality feels solid and the size matched the description.
+R00036,B01000224,Dog Bed,2,neg,size_too_small,"Much smaller than the photos suggested, my pet barely fits."
+R00037,B01000224,Dog Bed,2,neg,sheds_fur,The fabric holds every bit of fur and it is impossible to brush off.
+R00038,B01000224,Dog Bed,4,pos,,"Exactly what the listing promised, fast shipping too."
+R00039,B01000224,Dog Bed,3,neg,packaging_damaged,Arrived with the box crushed and a tear in the fabric.
+R00040,B01000313,Dog Bed,1,neg,odor,"Strong chemical smell out of the box, took a week to air out."
+R00041,B01000313,Dog Bed,3,neg,sheds_fur,The fabric holds every bit of fur and it is impossible to brush off.
+R00042,B01000313,Dog Bed,1,neg,hard_to_clean,Hard to clean because the cover cannot be removed for washing.
+R00043,B01000313,Dog Bed,1,neg,sheds_fur,The fabric holds every bit of fur and it is impossible to brush off.
+R00044,B01000313,Dog Bed,1,neg,packaging_damaged,Arrived with the box crushed and a tear in the fabric.
+R00045,B01000320,Dog Bed,5,pos,,Easy to clean and my puppy loves it.
+R00046,B01000320,Dog Bed,5,pos,,"Exactly what the listing promised, fast shipping too."
+R00047,B01000320,Dog Bed,5,pos,,Quality feels solid and the size matched the description.
+R00048,B01000320,Dog Bed,1,neg,sheds_fur,The fabric holds every bit of fur and it is impossible to brush off.
+R00049,B01000320,Dog Bed,5,pos,,"Great value for the price, my cat uses it every day."
+R00050,B01000320,Dog Bed,4,pos,,"Great value for the price, my cat uses it every day."
+R00051,B01000320,Dog Bed,5,pos,,"Exactly what the listing promised, fast shipping too."
+R00052,B01000337,Dog Bed,5,pos,,Easy to clean and my puppy loves it.
+R00053,B01000337,Dog Bed,1,neg,odor,"Strong chemical smell out of the box, took a week to air out."
+R00054,B01000337,Dog Bed,4,pos,,Easy to clean and my puppy loves it.
+R00055,B01000337,Dog Bed,4,pos,,"Great value for the price, my cat uses it every day."
+R00056,B01000337,Dog Bed,5,pos,,"Great value for the price, my cat uses it every day."
+R00057,B01000337,Dog Bed,3,neg,sheds_fur,The fabric holds every bit of fur and it is impossible to brush off.
+R00058,B01000337,Dog Bed,5,pos,,"Great value for the price, my cat uses it every day."
+R00059,B01000337,Dog Bed,5,pos,,Easy to clean and my puppy loves it.
+R00060,B01000337,Dog Bed,2,neg,packaging_damaged,Arrived with the box crushed and a tear in the fabric.
+R00061,B01000380,Dog Bed,4,pos,,Easy to clean and my puppy loves it.
+R00062,B01000380,Dog Bed,1,neg,odor,"Strong chemical smell out of the box, took a week to air out."
+R00063,B01000380,Dog Bed,2,neg,hard_to_clean,Hard to clean because the cover cannot be removed for washing.
+R00064,B01000380,Dog Bed,1,neg,odor,"Strong chemical smell out of the box, took a week to air out."
+R00065,B01000380,Dog Bed,5,pos,,Quality feels solid and the size matched the description.
+R00066,B01000380,Dog Bed,5,pos,,Held up well after a month of daily use.
+R00067,B01000392,Pet Grooming Brush,4,pos,,Easy to clean and my puppy loves it.
+R00068,B01000392,Pet Grooming Brush,1,neg,fragile_parts,The buckle cracked within a month of normal use.
+R00069,B01000392,Pet Grooming Brush,3,neg,color_mismatch,The color looks nothing like the listing photos.
+R00070,B01000392,Pet Grooming Brush,4,pos,,Quality feels solid and the size matched the description.
+R00071,B01000392,Pet Grooming Brush,4,pos,,Held up well after a month of daily use.
+R00072,B01000392,Pet Grooming Brush,2,neg,size_too_small,"Much smaller than the photos suggested, my pet barely fits."
+R00073,B01000392,Pet Grooming Brush,5,pos,,Quality feels solid and the size matched the description.
+R00074,B01000428,Pet Grooming Brush,5,pos,,Easy to clean and my puppy loves it.
+R00075,B01000428,Pet Grooming Brush,2,neg,sheds_fur,The fabric holds every bit of fur and it is impossible to brush off.
+R00076,B01000428,Pet Grooming Brush,3,neg,color_mismatch,The color looks nothing like the listing photos.
+R00077,B01000428,Pet Grooming Brush,1,neg,sheds_fur,The fabric holds every bit of fur and it is impossible to brush off.
+R00078,B01000428,Pet Grooming Brush,5,pos,,Quality feels solid and the size matched the description.
+R00079,B01000440,Pet Grooming Brush,2,neg,fragile_parts,The buckle cracked within a month of normal use.
+R00080,B01000440,Pet Grooming Brush,5,pos,,Easy to clean and my puppy loves it.
+R00081,B01000440,Pet Grooming Brush,5,pos,,"Great value for the price, my cat uses it every day."
+R00082,B01000440,Pet Grooming Brush,5,pos,,"Exactly what the listing promised, fast shipping too."
+R00083,B01000440,Pet Grooming Brush,2,neg,color_mismatch,The color looks nothing like the listing photos.
+R00084,B01000440,Pet Grooming Brush,5,pos,,"Exactly what the listing promised, fast shipping too."
+R00085,B01000440,Pet Grooming Brush,2,neg,color_mismatch,The color looks nothing like the listing photos.
+R00086,B01000440,Pet Grooming Brush,4,pos,,"Exactly what the listing promised, fast shipping too."
+R00087,B01000488,Pet Grooming Brush,3,neg,fragile_parts,The buckle cracked within a month of normal use.
+R00088,B01000488,Pet Grooming Brush,1,neg,fragile_parts,The buckle cracked within a month of normal use.
+R00089,B01000488,Pet Grooming Brush,1,neg,size_too_small,"Much smaller than the photos suggested, my pet barely fits."
+R00090,B01000488,Pet Grooming Brush,4,pos,,Easy to clean and my puppy loves it.
+R00091,B01000488,Pet Grooming Brush,1,neg,fragile_parts,The buckle cracked within a month of normal use.
+R00092,B01000488,Pet Grooming Brush,2,neg,fragile_parts,The buckle cracked within a month of normal use.
+R00093,B01000488,Pet Grooming Brush,4,pos,,Held up well after a month of daily use.
+R00094,B01000488,Pet Grooming Brush,2,neg,fragile_parts,The buckle cracked within a month of normal use.
+R00095,B01000561,Pet Grooming Brush,4,pos,,Held up well after a month of daily use.
+R00096,B01000561,Pet Grooming Brush,3,neg,color_mismatch,The color looks nothing like the listing photos.
+R00097,B01000561,Pet Grooming Brush,5,pos,,Easy to clean and my puppy loves it.
+R00098,B01000561,Pet Grooming Brush,5,pos,,"Exactly what the listing promised, fast shipping too."
+R00099,B01000561,Pet Grooming Brush,5,pos,,Held up well after a month of daily use.
+R00100,B01000634,Pet Grooming Brush,2,neg,sheds_fur,The fabric holds every bit of fur and it is impossible to brush off.
+R00101,B01000634,Pet Grooming Brush,2,neg,size_too_small,"Much smaller than the photos suggested, my pet barely fits."
+R00102,B01000634,Pet Grooming Brush,4,pos,,Quality feels solid and the size matched the description.
+R00103,B01000634,Pet Grooming Brush,1,neg,color_mismatch,The color looks nothing like the listing photos.
+R00104,B01000634,Pet Grooming Brush,4,pos,,Held up well after a month of daily use.
+R00105,B01000634,Pet Grooming Brush,2,neg,color_mismatch,The color looks nothing like the listing photos.
+R00106,B01000679,Pet Grooming Brush,5,pos,,"Exactly what the listing promised, fast shipping too."
+R00107,B01000679,Pet Grooming Brush,4,pos,,Held up well after a month of daily use.
+R00108,B01000679,Pet Grooming Brush,2,neg,color_mismatch,The color looks nothing like the listing photos.
+R00109,B01000679,Pet Grooming Brush,2,neg,size_too_small,"Much smaller than the photos suggested, my pet barely fits."
+R00110,B01000679,Pet Grooming Brush,5,pos,,Quality feels solid and the size matched the description.
+R00111,B01000679,Pet Grooming Brush,5,pos,,"Great value for the price, my cat uses it every day."
+R00112,B01000679,Pet Grooming Brush,5,pos,,"Exactly what the listing promised, fast shipping too."
+R00113,B01000679,Pet Grooming Brush,4,pos,,Held up well after a month of daily use.
+R00114,B01000739,Pet Grooming Brush,2,neg,sheds_fur,The fabric holds every bit of fur and it is impossible to brush off.
+R00115,B01000739,Pet Grooming Brush,1,neg,sheds_fur,The fabric holds every bit of fur and it is impossible to brush off.
+R00116,B01000739,Pet Grooming Brush,4,pos,,Quality feels solid and the size matched the description.
+R00117,B01000739,Pet Grooming Brush,5,pos,,Quality feels solid and the size matched the description.
+R00118,B01000739,Pet Grooming Brush,1,neg,color_mismatch,The color looks nothing like the listing photos.
+R00119,B01000759,Slow Feeder Bowl,5,pos,,Held up well after a month of daily use.
+R00120,B01000759,Slow Feeder Bowl,1,neg,hard_to_clean,Hard to clean because the cover cannot be removed for washing.
+R00121,B01000759,Slow Feeder Bowl,1,neg,hard_to_clean,Hard to clean because the cover cannot be removed for washing.
+R00122,B01000759,Slow Feeder Bowl,5,pos,,"Exactly what the listing promised, fast shipping too."
+R00123,B01000759,Slow Feeder Bowl,5,pos,,"Great value for the price, my cat uses it every day."
+R00124,B01000779,Slow Feeder Bowl,5,pos,,Quality feels solid and the size matched the description.
+R00125,B01000779,Slow Feeder Bowl,3,neg,size_too_small,"Much smaller than the photos suggested, my pet barely fits."
+R00126,B01000779,Slow Feeder Bowl,5,pos,,Held up well after a month of daily use.
+R00127,B01000779,Slow Feeder Bowl,2,neg,size_too_small,"Much smaller than the photos suggested, my pet barely fits."
+R00128,B01000779,Slow Feeder Bowl,4,pos,,Easy to clean and my puppy loves it.
+R00129,B01000779,Slow Feeder Bowl,4,pos,,Held up well after a month of daily use.
+R00130,B01000779,Slow Feeder Bowl,2,neg,odor,"Strong chemical smell out of the box, took a week to air out."
+R00131,B01000796,Slow Feeder Bowl,4,pos,,Held up well after a month of daily use.
+R00132,B01000796,Slow Feeder Bowl,5,pos,,Held up well after a month of daily use.
+R00133,B01000796,Slow Feeder Bowl,4,pos,,Easy to clean and my puppy loves it.
+R00134,B01000796,Slow Feeder Bowl,2,neg,hard_to_clean,Hard to clean because the cover cannot be removed for washing.
+R00135,B01000796,Slow Feeder Bowl,5,pos,,Held up well after a month of daily use.
+R00136,B01000796,Slow Feeder Bowl,5,pos,,Held up well after a month of daily use.
+R00137,B01000796,Slow Feeder Bowl,5,pos,,Easy to clean and my puppy loves it.
+R00138,B01000796,Slow Feeder Bowl,2,neg,odor,"Strong chemical smell out of the box, took a week to air out."
+R00139,B01000864,Slow Feeder Bowl,5,pos,,"Exactly what the listing promised, fast shipping too."
+R00140,B01000864,Slow Feeder Bowl,4,pos,,Quality feels solid and the size matched the description.
+R00141,B01000864,Slow Feeder Bowl,5,pos,,Quality feels solid and the size matched the description.
+R00142,B01000864,Slow Feeder Bowl,5,pos,,"Exactly what the listing promised, fast shipping too."
+R00143,B01000864,Slow Feeder Bowl,1,neg,jams_food,Kibble gets stuck in the maze and my dog just gives up.
+R00144,B01000864,Slow Feeder Bowl,5,pos,,Quality feels solid and the size matched the description.
+R00145,B01000864,Slow Feeder Bowl,5,pos,,"Great value for the price, my cat uses it every day."
+R00146,B01000864,Slow Feeder Bowl,5,pos,,Easy to clean and my puppy loves it.
+R00147,B01000864,Slow Feeder Bowl,5,pos,,Easy to clean and my puppy loves it.
+R00148,B01000881,Slow Feeder Bowl,3,neg,odor,"Strong chemical smell out of the box, took a week to air out."
+R00149,B01000881,Slow Feeder Bowl,5,pos,,Quality feels solid and the size matched the description.
+R00150,B01000881,Slow Feeder Bowl,5,pos,,Held up well after a month of daily use.
+R00151,B01000881,Slow Feeder Bowl,5,pos,,"Exactly what the listing promised, fast shipping too."
+R00152,B01000881,Slow Feeder Bowl,5,pos,,"Exactly what the listing promised, fast shipping too."
+R00153,B01000910,Slow Feeder Bowl,2,neg,odor,"Strong chemical smell out of the box, took a week to air out."
+R00154,B01000910,Slow Feeder Bowl,5,pos,,Easy to clean and my puppy loves it.
+R00155,B01000910,Slow Feeder Bowl,2,neg,size_too_small,"Much smaller than the photos suggested, my pet barely fits."
+R00156,B01000910,Slow Feeder Bowl,5,pos,,"Great value for the price, my cat uses it every day."
+R00157,B01000910,Slow Feeder Bowl,5,pos,,"Exactly what the listing promised, fast shipping too."
+R00158,B01000989,Slow Feeder Bowl,2,neg,size_too_small,"Much smaller than the photos suggested, my pet barely fits."
+R00159,B01000989,Slow Feeder Bowl,5,pos,,"Exactly what the listing promised, fast shipping too."
+R00160,B01000989,Slow Feeder Bowl,4,pos,,"Exactly what the listing promised, fast shipping too."
+R00161,B01000989,Slow Feeder Bowl,2,neg,odor,"Strong chemical smell out of the box, took a week to air out."
+R00162,B01000989,Slow Feeder Bowl,4,pos,,"Great value for the price, my cat uses it every day."
+R00163,B01000989,Slow Feeder Bowl,2,neg,jams_food,Kibble gets stuck in the maze and my dog just gives up.
+R00164,B01000989,Slow Feeder Bowl,4,pos,,Held up well after a month of daily use.
+R00165,B01000989,Slow Feeder Bowl,5,pos,,Easy to clean and my puppy loves it.
+R00166,B01001009,Cat Litter Mat,5,pos,,Easy to clean and my puppy loves it.
+R00167,B01001009,Cat Litter Mat,5,pos,,"Exactly what the listing promised, fast shipping too."
+R00168,B01001009,Cat Litter Mat,2,neg,size_too_small,"Much smaller than the photos suggested, my pet barely fits."
+R00169,B01001009,Cat Litter Mat,2,neg,size_too_small,"Much smaller than the photos suggested, my pet barely fits."
+R00170,B01001009,Cat Litter Mat,4,pos,,"Exactly what the listing promised, fast shipping too."
+R00171,B01001009,Cat Litter Mat,4,pos,,Quality feels solid and the size matched the description.
+R00172,B01001009,Cat Litter Mat,5,pos,,Held up well after a month of daily use.
+R00173,B01001036,Cat Litter Mat,1,neg,color_mismatch,The color looks nothing like the listing photos.
+R00174,B01001036,Cat Litter Mat,2,neg,size_too_small,"Much smaller than the photos suggested, my pet barely fits."
+R00175,B01001036,Cat Litter Mat,5,pos,,Quality feels solid and the size matched the description.
+R00176,B01001036,Cat Litter Mat,3,neg,odor,"Strong chemical smell out of the box, took a week to air out."
+R00177,B01001036,Cat Litter Mat,5,pos,,Held up well after a month of daily use.
+R00178,B01001036,Cat Litter Mat,4,pos,,Held up well after a month of daily use.
+R00179,B01001036,Cat Litter Mat,1,neg,color_mismatch,The color looks nothing like the listing photos.
+R00180,B01001036,Cat Litter Mat,5,pos,,Quality feels solid and the size matched the description.
+R00181,B01001036,Cat Litter Mat,5,pos,,Held up well after a month of daily use.
+R00182,B01001087,Cat Litter Mat,5,pos,,Held up well after a month of daily use.
+R00183,B01001087,Cat Litter Mat,4,pos,,Quality feels solid and the size matched the description.
+R00184,B01001087,Cat Litter Mat,4,pos,,Held up well after a month of daily use.
+R00185,B01001087,Cat Litter Mat,2,neg,color_mismatch,The color looks nothing like the listing photos.
+R00186,B01001087,Cat Litter Mat,5,pos,,Quality feels solid and the size matched the description.
+R00187,B01001087,Cat Litter Mat,4,pos,,Quality feels solid and the size matched the description.
+R00188,B01001087,Cat Litter Mat,5,pos,,Easy to clean and my puppy loves it.
+R00189,B01001087,Cat Litter Mat,5,pos,,"Great value for the price, my cat uses it every day."
+R00190,B01001087,Cat Litter Mat,5,pos,,"Great value for the price, my cat uses it every day."
+R00191,B01001162,Cat Litter Mat,5,pos,,"Exactly what the listing promised, fast shipping too."
+R00192,B01001162,Cat Litter Mat,1,neg,size_too_small,"Much smaller than the photos suggested, my pet barely fits."
+R00193,B01001162,Cat Litter Mat,5,pos,,Quality feels solid and the size matched the description.
+R00194,B01001162,Cat Litter Mat,5,pos,,"Great value for the price, my cat uses it every day."
+R00195,B01001162,Cat Litter Mat,5,pos,,"Great value for the price, my cat uses it every day."
+R00196,B01001162,Cat Litter Mat,5,pos,,Easy to clean and my puppy loves it.
+R00197,B01001162,Cat Litter Mat,4,pos,,Easy to clean and my puppy loves it.
+R00198,B01001179,Cat Litter Mat,4,pos,,Held up well after a month of daily use.
+R00199,B01001179,Cat Litter Mat,4,pos,,Quality feels solid and the size matched the description.
+R00200,B01001179,Cat Litter Mat,5,pos,,Held up well after a month of daily use.
+R00201,B01001179,Cat Litter Mat,4,pos,,Held up well after a month of daily use.
+R00202,B01001179,Cat Litter Mat,5,pos,,"Exactly what the listing promised, fast shipping too."
+R00203,B01001179,Cat Litter Mat,5,pos,,Easy to clean and my puppy loves it.
+R00204,B01001179,Cat Litter Mat,5,pos,,Held up well after a month of daily use.
+R00205,B01001179,Cat Litter Mat,5,pos,,Easy to clean and my puppy loves it.
+R00206,B01001258,Cat Litter Mat,5,pos,,Held up well after a month of daily use.
+R00207,B01001258,Cat Litter Mat,5,pos,,Quality feels solid and the size matched the description.
+R00208,B01001258,Cat Litter Mat,1,neg,odor,"Strong chemical smell out of the box, took a week to air out."
+R00209,B01001258,Cat Litter Mat,5,pos,,Easy to clean and my puppy loves it.
+R00210,B01001258,Cat Litter Mat,5,pos,,Quality feels solid and the size matched the description.
+R00211,B01001306,Cat Litter Mat,3,neg,hard_to_clean,Hard to clean because the cover cannot be removed for washing.
+R00212,B01001306,Cat Litter Mat,5,pos,,"Exactly what the listing promised, fast shipping too."
+R00213,B01001306,Cat Litter Mat,1,neg,odor,"Strong chemical smell out of the box, took a week to air out."
+R00214,B01001306,Cat Litter Mat,2,neg,color_mismatch,The color looks nothing like the listing photos.
+R00215,B01001306,Cat Litter Mat,5,pos,,"Great value for the price, my cat uses it every day."
+R00216,B01001306,Cat Litter Mat,1,neg,size_too_small,"Much smaller than the photos suggested, my pet barely fits."
+R00217,B01001306,Cat Litter Mat,4,pos,,Held up well after a month of daily use.
+R00218,B01001306,Cat Litter Mat,5,pos,,Easy to clean and my puppy loves it.
+R00219,B01001342,Pet Water Fountain,5,pos,,Easy to clean and my puppy loves it.
+R00220,B01001342,Pet Water Fountain,4,pos,,"Great value for the price, my cat uses it every day."
+R00221,B01001342,Pet Water Fountain,5,pos,,Easy to clean and my puppy loves it.
+R00222,B01001342,Pet Water Fountain,4,pos,,Quality feels solid and the size matched the description.
+R00223,B01001342,Pet Water Fountain,2,neg,leaking,Started leaking water after two weeks of daily use.
+R00224,B01001368,Pet Water Fountain,5,pos,,Held up well after a month of daily use.
+R00225,B01001368,Pet Water Fountain,5,pos,,"Great value for the price, my cat uses it every day."
+R00226,B01001368,Pet Water Fountain,4,pos,,Held up well after a month of daily use.
+R00227,B01001368,Pet Water Fountain,2,neg,noisy,The pump is loud at night and keeps the whole room awake.
+R00228,B01001368,Pet Water Fountain,3,neg,hard_to_clean,Hard to clean because the cover cannot be removed for washing.
+R00229,B01001381,Pet Water Fountain,5,pos,,Quality feels solid and the size matched the description.
+R00230,B01001381,Pet Water Fountain,1,neg,unclear_manual,"Instructions are unclear, it took me forever to set it up."
+R00231,B01001381,Pet Water Fountain,4,pos,,Easy to clean and my puppy loves it.
+R00232,B01001381,Pet Water Fountain,5,pos,,"Great value for the price, my cat uses it every day."
+R00233,B01001381,Pet Water Fountain,4,pos,,Quality feels solid and the size matched the description.
+R00234,B01001381,Pet Water Fountain,4,pos,,"Great value for the price, my cat uses it every day."
+R00235,B01001441,Pet Water Fountain,5,pos,,Held up well after a month of daily use.
+R00236,B01001441,Pet Water Fountain,5,pos,,"Exactly what the listing promised, fast shipping too."
+R00237,B01001441,Pet Water Fountain,1,neg,unclear_manual,"Instructions are unclear, it took me forever to set it up."
+R00238,B01001441,Pet Water Fountain,4,pos,,"Exactly what the listing promised, fast shipping too."
+R00239,B01001441,Pet Water Fountain,1,neg,leaking,Started leaking water after two weeks of daily use.
+R00240,B01001527,Pet Water Fountain,2,neg,hard_to_clean,Hard to clean because the cover cannot be removed for washing.
+R00241,B01001527,Pet Water Fountain,5,pos,,Easy to clean and my puppy loves it.
+R00242,B01001527,Pet Water Fountain,2,neg,unclear_manual,"Instructions are unclear, it took me forever to set it up."
+R00243,B01001527,Pet Water Fountain,3,neg,leaking,Started leaking water after two weeks of daily use.
+R00244,B01001527,Pet Water Fountain,4,pos,,Held up well after a month of daily use.
+R00245,B01001527,Pet Water Fountain,2,neg,noisy,The pump is loud at night and keeps the whole room awake.
+R00246,B01001527,Pet Water Fountain,2,neg,fragile_parts,The buckle cracked within a month of normal use.
+R00247,B01001527,Pet Water Fountain,2,neg,leaking,Started leaking water after two weeks of daily use.
+R00248,B01001527,Pet Water Fountain,2,neg,hard_to_clean,Hard to clean because the cover cannot be removed for washing.
+R00249,B01001605,Pet Water Fountain,5,pos,,Easy to clean and my puppy loves it.
+R00250,B01001605,Pet Water Fountain,5,pos,,Easy to clean and my puppy loves it.
+R00251,B01001605,Pet Water Fountain,5,pos,,"Great value for the price, my cat uses it every day."
+R00252,B01001605,Pet Water Fountain,5,pos,,Easy to clean and my puppy loves it.
+R00253,B01001605,Pet Water Fountain,5,pos,,"Exactly what the listing promised, fast shipping too."
+R00254,B01001605,Pet Water Fountain,1,neg,fragile_parts,The buckle cracked within a month of normal use.
+R00255,B01001605,Pet Water Fountain,5,pos,,"Exactly what the listing promised, fast shipping too."
+R00256,B01001605,Pet Water Fountain,5,pos,,"Exactly what the listing promised, fast shipping too."
+R00257,B01001605,Pet Water Fountain,3,neg,fragile_parts,The buckle cracked within a month of normal use.
+R00258,B01001656,Pet Water Fountain,5,pos,,Held up well after a month of daily use.
+R00259,B01001656,Pet Water Fountain,1,neg,leaking,Started leaking water after two weeks of daily use.
+R00260,B01001656,Pet Water Fountain,4,pos,,Held up well after a month of daily use.
+R00261,B01001656,Pet Water Fountain,1,neg,hard_to_clean,Hard to clean because the cover cannot be removed for washing.
+R00262,B01001656,Pet Water Fountain,3,neg,hard_to_clean,Hard to clean because the cover cannot be removed for washing.
+R00263,B01001656,Pet Water Fountain,4,pos,,Quality feels solid and the size matched the description.
+R00264,B01001690,Pet Water Fountain,2,neg,leaking,Started leaking water after two weeks of daily use.
+R00265,B01001690,Pet Water Fountain,5,pos,,Held up well after a month of daily use.
+R00266,B01001690,Pet Water Fountain,1,neg,hard_to_clean,Hard to clean because the cover cannot be removed for washing.
+R00267,B01001690,Pet Water Fountain,1,neg,unclear_manual,"Instructions are unclear, it took me forever to set it up."
+R00268,B01001690,Pet Water Fountain,1,neg,hard_to_clean,Hard to clean because the cover cannot be removed for washing.
+R00269,B01001742,Pet Water Fountain,4,pos,,Held up well after a month of daily use.
+R00270,B01001742,Pet Water Fountain,2,neg,leaking,Started leaking water after two weeks of daily use.
+R00271,B01001742,Pet Water Fountain,5,pos,,Held up well after a month of daily use.
+R00272,B01001742,Pet Water Fountain,5,pos,,Easy to clean and my puppy loves it.
+R00273,B01001742,Pet Water Fountain,2,neg,leaking,Started leaking water after two weeks of daily use.
+R00274,B01001742,Pet Water Fountain,2,neg,unclear_manual,"Instructions are unclear, it took me forever to set it up."
+R00275,B01001742,Pet Water Fountain,5,pos,,"Great value for the price, my cat uses it every day."
+R00276,B01001742,Pet Water Fountain,1,neg,leaking,Started leaking water after two weeks of daily use.
+R00277,B01001830,Dog Leash,5,pos,,Easy to clean and my puppy loves it.
+R00278,B01001830,Dog Leash,5,pos,,Quality feels solid and the size matched the description.
+R00279,B01001830,Dog Leash,2,neg,strap_breaks,The strap snapped on our very first walk.
+R00280,B01001830,Dog Leash,1,neg,too_heavy,"Way heavier than expected, not portable at all."
+R00281,B01001830,Dog Leash,5,pos,,"Great value for the price, my cat uses it every day."
+R00282,B01001830,Dog Leash,2,neg,too_heavy,"Way heavier than expected, not portable at all."
+R00283,B01001830,Dog Leash,5,pos,,"Exactly what the listing promised, fast shipping too."
+R00284,B01001830,Dog Leash,5,pos,,"Exactly what the listing promised, fast shipping too."
+R00285,B01001830,Dog Leash,5,pos,,Easy to clean and my puppy loves it.
+R00286,B01001844,Dog Leash,3,neg,strap_breaks,The strap snapped on our very first walk.
+R00287,B01001844,Dog Leash,5,pos,,Held up well after a month of daily use.
+R00288,B01001844,Dog Leash,5,pos,,"Great value for the price, my cat uses it every day."
+R00289,B01001844,Dog Leash,5,pos,,Quality feels solid and the size matched the description.
+R00290,B01001844,Dog Leash,3,neg,fragile_parts,The buckle cracked within a month of normal use.
+R00291,B01001844,Dog Leash,2,neg,strap_breaks,The strap snapped on our very first walk.
+R00292,B01001844,Dog Leash,1,neg,fragile_parts,The buckle cracked within a month of normal use.
+R00293,B01001898,Dog Leash,5,pos,,"Exactly what the listing promised, fast shipping too."
+R00294,B01001898,Dog Leash,2,neg,too_heavy,"Way heavier than expected, not portable at all."
+R00295,B01001898,Dog Leash,3,neg,strap_breaks,The strap snapped on our very first walk.
+R00296,B01001898,Dog Leash,5,pos,,Easy to clean and my puppy loves it.
+R00297,B01001898,Dog Leash,5,pos,,"Exactly what the listing promised, fast shipping too."
+R00298,B01001898,Dog Leash,5,pos,,"Great value for the price, my cat uses it every day."
+R00299,B01001898,Dog Leash,4,pos,,Easy to clean and my puppy loves it.
+R00300,B01001898,Dog Leash,2,neg,too_heavy,"Way heavier than expected, not portable at all."
+R00301,B01001907,Dog Leash,2,neg,strap_breaks,The strap snapped on our very first walk.
+R00302,B01001907,Dog Leash,5,pos,,Quality feels solid and the size matched the description.
+R00303,B01001907,Dog Leash,1,neg,strap_breaks,The strap snapped on our very first walk.
+R00304,B01001907,Dog Leash,3,neg,strap_breaks,The strap snapped on our very first walk.
+R00305,B01001907,Dog Leash,5,pos,,"Exactly what the listing promised, fast shipping too."
+R00306,B01001907,Dog Leash,3,neg,fragile_parts,The buckle cracked within a month of normal use.
+R00307,B01001907,Dog Leash,1,neg,fragile_parts,The buckle cracked within a month of normal use.
+R00308,B01001944,Dog Leash,2,neg,too_heavy,"Way heavier than expected, not portable at all."
+R00309,B01001944,Dog Leash,2,neg,strap_breaks,The strap snapped on our very first walk.
+R00310,B01001944,Dog Leash,5,pos,,Quality feels solid and the size matched the description.
+R00311,B01001944,Dog Leash,2,neg,too_heavy,"Way heavier than expected, not portable at all."
+R00312,B01001944,Dog Leash,2,neg,fragile_parts,The buckle cracked within a month of normal use.
+R00313,B01001944,Dog Leash,1,neg,fragile_parts,The buckle cracked within a month of normal use.
+R00314,B01001944,Dog Leash,5,pos,,Quality feels solid and the size matched the description.
+R00315,B01001944,Dog Leash,4,pos,,Held up well after a month of daily use.
+R00316,B01001944,Dog Leash,5,pos,,"Great value for the price, my cat uses it every day."
+R00317,B01001995,Dog Leash,2,neg,too_heavy,"Way heavier than expected, not portable at all."
+R00318,B01001995,Dog Leash,2,neg,strap_breaks,The strap snapped on our very first walk.
+R00319,B01001995,Dog Leash,1,neg,fragile_parts,The buckle cracked within a month of normal use.
+R00320,B01001995,Dog Leash,5,pos,,Easy to clean and my puppy loves it.
+R00321,B01001995,Dog Leash,4,pos,,"Great value for the price, my cat uses it every day."
+R00322,B01001995,Dog Leash,1,neg,fragile_parts,The buckle cracked within a month of normal use.
+R00323,B01001995,Dog Leash,5,pos,,Held up well after a month of daily use.
+R00324,B01001995,Dog Leash,4,pos,,"Great value for the price, my cat uses it every day."
+R00325,B01002017,Dog Leash,2,neg,too_heavy,"Way heavier than expected, not portable at all."
+R00326,B01002017,Dog Leash,3,neg,fragile_parts,The buckle cracked within a month of normal use.
+R00327,B01002017,Dog Leash,5,pos,,"Exactly what the listing promised, fast shipping too."
+R00328,B01002017,Dog Leash,5,pos,,Quality feels solid and the size matched the description.
+R00329,B01002017,Dog Leash,3,neg,strap_breaks,The strap snapped on our very first walk.
+R00330,B01002017,Dog Leash,2,neg,too_heavy,"Way heavier than expected, not portable at all."
+R00331,B01002029,Pet Carrier Backpack,5,pos,,"Great value for the price, my cat uses it every day."
+R00332,B01002029,Pet Carrier Backpack,4,pos,,Easy to clean and my puppy loves it.
+R00333,B01002029,Pet Carrier Backpack,5,pos,,"Great value for the price, my cat uses it every day."
+R00334,B01002029,Pet Carrier Backpack,5,pos,,Easy to clean and my puppy loves it.
+R00335,B01002029,Pet Carrier Backpack,3,neg,too_heavy,"Way heavier than expected, not portable at all."
+R00336,B01002029,Pet Carrier Backpack,5,pos,,Quality feels solid and the size matched the description.
+R00337,B01002029,Pet Carrier Backpack,5,pos,,Held up well after a month of daily use.
+R00338,B01002029,Pet Carrier Backpack,5,pos,,Quality feels solid and the size matched the description.
+R00339,B01002101,Pet Carrier Backpack,4,pos,,Quality feels solid and the size matched the description.
+R00340,B01002101,Pet Carrier Backpack,2,neg,zipper_stuck,"The zipper jams every time, feels cheap."
+R00341,B01002101,Pet Carrier Backpack,2,neg,too_heavy,"Way heavier than expected, not portable at all."
+R00342,B01002101,Pet Carrier Backpack,5,pos,,Held up well after a month of daily use.
+R00343,B01002101,Pet Carrier Backpack,5,pos,,Easy to clean and my puppy loves it.
+R00344,B01002101,Pet Carrier Backpack,5,pos,,Held up well after a month of daily use.
+R00345,B01002101,Pet Carrier Backpack,1,neg,too_heavy,"Way heavier than expected, not portable at all."
+R00346,B01002101,Pet Carrier Backpack,4,pos,,Held up well after a month of daily use.
+R00347,B01002101,Pet Carrier Backpack,4,pos,,"Exactly what the listing promised, fast shipping too."
+R00348,B01002153,Pet Carrier Backpack,1,neg,zipper_stuck,"The zipper jams every time, feels cheap."
+R00349,B01002153,Pet Carrier Backpack,5,pos,,Easy to clean and my puppy loves it.
+R00350,B01002153,Pet Carrier Backpack,1,neg,size_too_small,"Much smaller than the photos suggested, my pet barely fits."
+R00351,B01002153,Pet Carrier Backpack,1,neg,straps_uncomfortable,Shoulder straps dig in after ten minutes.
+R00352,B01002153,Pet Carrier Backpack,2,neg,size_too_small,"Much smaller than the photos suggested, my pet barely fits."
+R00353,B01002153,Pet Carrier Backpack,3,neg,zipper_stuck,"The zipper jams every time, feels cheap."
+R00354,B01002153,Pet Carrier Backpack,2,neg,straps_uncomfortable,Shoulder straps dig in after ten minutes.
+R00355,B01002153,Pet Carrier Backpack,3,neg,zipper_stuck,"The zipper jams every time, feels cheap."
+R00356,B01002209,Pet Carrier Backpack,2,neg,too_heavy,"Way heavier than expected, not portable at all."
+R00357,B01002209,Pet Carrier Backpack,2,neg,too_heavy,"Way heavier than expected, not portable at all."
+R00358,B01002209,Pet Carrier Backpack,1,neg,size_too_small,"Much smaller than the photos suggested, my pet barely fits."
+R00359,B01002209,Pet Carrier Backpack,5,pos,,Held up well after a month of daily use.
+R00360,B01002209,Pet Carrier Backpack,5,pos,,Easy to clean and my puppy loves it.
+R00361,B01002241,Pet Carrier Backpack,4,pos,,Easy to clean and my puppy loves it.
+R00362,B01002241,Pet Carrier Backpack,5,pos,,Held up well after a month of daily use.
+R00363,B01002241,Pet Carrier Backpack,5,pos,,Quality feels solid and the size matched the description.
+R00364,B01002241,Pet Carrier Backpack,4,pos,,"Great value for the price, my cat uses it every day."
+R00365,B01002241,Pet Carrier Backpack,5,pos,,Held up well after a month of daily use.
+R00366,B01002241,Pet Carrier Backpack,5,pos,,"Exactly what the listing promised, fast shipping too."
+R00367,B01002271,Pet Carrier Backpack,1,neg,zipper_stuck,"The zipper jams every time, feels cheap."
+R00368,B01002271,Pet Carrier Backpack,1,neg,too_heavy,"Way heavier than expected, not portable at all."
+R00369,B01002271,Pet Carrier Backpack,2,neg,size_too_small,"Much smaller than the photos suggested, my pet barely fits."
+R00370,B01002271,Pet Carrier Backpack,5,pos,,Easy to clean and my puppy loves it.
+R00371,B01002271,Pet Carrier Backpack,5,pos,,Quality feels solid and the size matched the description.
+R00372,B01002271,Pet Carrier Backpack,5,pos,,Easy to clean and my puppy loves it.
+R00373,B01002271,Pet Carrier Backpack,3,neg,too_heavy,"Way heavier than expected, not portable at all."
+R00374,B01002271,Pet Carrier Backpack,3,neg,size_too_small,"Much smaller than the photos suggested, my pet barely fits."
+R00375,B01002360,Chew Toy,5,pos,,Held up well after a month of daily use.
+R00376,B01002360,Chew Toy,4,pos,,Held up well after a month of daily use.
+R00377,B01002360,Chew Toy,5,pos,,Easy to clean and my puppy loves it.
+R00378,B01002360,Chew Toy,5,pos,,Held up well after a month of daily use.
+R00379,B01002360,Chew Toy,2,neg,color_mismatch,The color looks nothing like the listing photos.
+R00380,B01002360,Chew Toy,1,neg,fragile_parts,The buckle cracked within a month of normal use.
+R00381,B01002360,Chew Toy,2,neg,color_mismatch,The color looks nothing like the listing photos.
+R00382,B01002432,Chew Toy,5,pos,,"Great value for the price, my cat uses it every day."
+R00383,B01002432,Chew Toy,4,pos,,Quality feels solid and the size matched the description.
+R00384,B01002432,Chew Toy,2,neg,size_too_small,"Much smaller than the photos suggested, my pet barely fits."
+R00385,B01002432,Chew Toy,5,pos,,Quality feels solid and the size matched the description.
+R00386,B01002432,Chew Toy,4,pos,,Easy to clean and my puppy loves it.
+R00387,B01002503,Chew Toy,1,neg,size_too_small,"Much smaller than the photos suggested, my pet barely fits."
+R00388,B01002503,Chew Toy,3,neg,color_mismatch,The color looks nothing like the listing photos.
+R00389,B01002503,Chew Toy,5,pos,,Held up well after a month of daily use.
+R00390,B01002503,Chew Toy,1,neg,fragile_parts,The buckle cracked within a month of normal use.
+R00391,B01002503,Chew Toy,2,neg,size_too_small,"Much smaller than the photos suggested, my pet barely fits."
+R00392,B01002503,Chew Toy,5,pos,,"Great value for the price, my cat uses it every day."
+R00393,B01002545,Chew Toy,2,neg,fragile_parts,The buckle cracked within a month of normal use.
+R00394,B01002545,Chew Toy,3,neg,size_too_small,"Much smaller than the photos suggested, my pet barely fits."
+R00395,B01002545,Chew Toy,4,pos,,Quality feels solid and the size matched the description.
+R00396,B01002545,Chew Toy,5,pos,,"Exactly what the listing promised, fast shipping too."
+R00397,B01002545,Chew Toy,1,neg,fragile_parts,The buckle cracked within a month of normal use.
+R00398,B01002545,Chew Toy,5,pos,,"Exactly what the listing promised, fast shipping too."
+R00399,B01002545,Chew Toy,5,pos,,"Exactly what the listing promised, fast shipping too."
+R00400,B01002545,Chew Toy,1,neg,size_too_small,"Much smaller than the photos suggested, my pet barely fits."
+R00401,B01002545,Chew Toy,3,neg,size_too_small,"Much smaller than the photos suggested, my pet barely fits."
+R00402,B01002632,Chew Toy,5,pos,,"Exactly what the listing promised, fast shipping too."
+R00403,B01002632,Chew Toy,5,pos,,"Great value for the price, my cat uses it every day."
+R00404,B01002632,Chew Toy,4,pos,,"Exactly what the listing promised, fast shipping too."
+R00405,B01002632,Chew Toy,5,pos,,Held up well after a month of daily use.
+R00406,B01002632,Chew Toy,1,neg,odor,"Strong chemical smell out of the box, took a week to air out."
+R00407,B01002632,Chew Toy,5,pos,,"Great value for the price, my cat uses it every day."
+R00408,B01002632,Chew Toy,2,neg,color_mismatch,The color looks nothing like the listing photos.
+R00409,B01002632,Chew Toy,1,neg,color_mismatch,The color looks nothing like the listing photos.
+R00410,B01002632,Chew Toy,1,neg,color_mismatch,The color looks nothing like the listing photos.
+R00411,B01002707,Chew Toy,3,neg,size_too_small,"Much smaller than the photos suggested, my pet barely fits."
+R00412,B01002707,Chew Toy,4,pos,,Easy to clean and my puppy loves it.
+R00413,B01002707,Chew Toy,4,pos,,Easy to clean and my puppy loves it.
+R00414,B01002707,Chew Toy,5,pos,,Quality feels solid and the size matched the description.
+R00415,B01002707,Chew Toy,5,pos,,Easy to clean and my puppy loves it.
+R00416,B01002707,Chew Toy,5,pos,,Easy to clean and my puppy loves it.
+R00417,B01002707,Chew Toy,2,neg,color_mismatch,The color looks nothing like the listing photos.
+R00418,B01002707,Chew Toy,4,pos,,Easy to clean and my puppy loves it.
+R00419,B01002707,Chew Toy,2,neg,fragile_parts,The buckle cracked within a month of normal use.
